@@ -236,3 +236,8 @@ enum payment_status {
   FAILED
   REFUNDED
 }
+
+enum user_role {
+  CUSTOMER
+  ADMIN
+}
