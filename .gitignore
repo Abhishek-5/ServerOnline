@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Environment variables (contains secrets/API keys)
+.env
+.env.*
+
+# Neon CLI / local database config
+.neon
+
+# Backup files
+*.backup
+
+# Optional: AI coding assistant folders (if personal/local only)
+.agents/
+.claude/
+.cursor/
+.devin/
